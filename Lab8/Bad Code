@@ -1,0 +1,8 @@
+class Order:
+    def init(self, price):
+		    self.price = price
+
+		def calculate_total(self):
+		    tax = self.price * 0.18
+		    total = self.price + tax
+		    print("Total amount:", total)
