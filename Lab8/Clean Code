@@ -1,0 +1,19 @@
+class OrderCalculator:
+    def init(self, price):
+        self.price = price
+	
+		def calculate_total(self):
+			  tax = self.price * 0.18
+			  return self.price + tax
+			
+class ReceiptPrinter:
+		def print_receipt(self, amount):
+				print("Total amount:", amount)
+		
+
+# Usage.
+order = OrderCalculator(1000)
+total = order.calculate_total()
+		
+printer = ReceiptPrinter()
+printer.print_receipt(total)
